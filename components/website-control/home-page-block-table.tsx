@@ -36,15 +36,15 @@ const statusOptions: Option[] = [
 ];
 
 const componentOptions: Option[] = [
-  { label: "Slider", value: "slider" },
-  { label: "Banner", value: "banner" },
+ // { label: "Slider", value: "slider" },
+ // { label: "Banner", value: "banner" },
   { label: "FAQ", value: "faq" },
   { label: "Terms", value: "terms" },
   { label: "Policy", value: "policy" },
-  { label: "Hero", value: "hero" },
+//  { label: "Hero", value: "hero" },
   { label: "Testimonial", value: "testimonial" },
-  { label: "Feature", value: "feature" },
-  { label: "About Us", value: "about_us" },
+ // { label: "Feature", value: "feature" },
+ // { label: "About Us", value: "about_us" },
 ];
 
 export default function HomePageBlockTable() {

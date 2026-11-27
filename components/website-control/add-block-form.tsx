@@ -17,15 +17,15 @@ const statusOptions: Option[] = [
 ];
 
 const componentOptions = [
-  { value: "slider", label: "Slider" },
-  { value: "banner", label: "Banner" },
+ // { value: "slider", label: "Slider" },
+ // { value: "banner", label: "Banner" },
   { value: "faq", label: "FAQ" },
   { value: "terms", label: "Terms" },
   { value: "policy", label: "Policy" },
-  { value: "hero", label: "Hero" },
+ // { value: "hero", label: "Hero" },
   { value: "testimonial", label: "Testimonial" }, 
-  { value: "feature", label: "Feature" },
-  { value: "about_us", label: "About Us" },
+ // { value: "feature", label: "Feature" },
+ // { value: "about_us", label: "About Us" },
 ];
 
 const typeOptions = [

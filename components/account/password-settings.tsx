@@ -63,7 +63,7 @@ export default function PasswordSettings() {
     setSubmitting(true);
 
     try {
-      const res = await apiClient.post("/account/password", {
+      const res = await apiClient.put("/account/password", {
         current_password: currentPassword,
         password,
         password_confirmation: passwordConfirmation,
